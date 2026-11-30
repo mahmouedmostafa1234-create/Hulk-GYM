@@ -95,7 +95,7 @@ ul{ list-style: none; }
   content: '';
   position: absolute;
   inset: 0;
-  background-image: radial-gradient(rgba(57,255,20,0.09) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(57,255,20,0.09) 1px, transparent 1px) ;
   background-size: 26px 26px;
   opacity: 0.5;
   pointer-events: none;
